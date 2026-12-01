@@ -1,0 +1,9 @@
+{
+  "asap_target_working_days": 1,
+  "due_soon_days": 3,
+  "subdivisions": {
+    "_note": "Business days skip weekends and national public holidays. Set a state or province (for example \"NSW\" or \"ON\") to also skip its local holidays.",
+    "AU": null,
+    "CA": null
+  }
+}

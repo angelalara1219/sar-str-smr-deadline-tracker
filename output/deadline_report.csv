@@ -1,0 +1,57 @@
+case_id,country,regulator,report,clock_start,due,time_left,status,filed_on,next_continuing_sar_due,analyst,note,checked_at
+AU-2628,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-04-01,2026-04-08,,Filed on time,2026-04-08,,S. Patel,,2026-12-01 09:00
+CA-2612,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-06-26,2026-07-06,,Filed on time,2026-07-06,,A. Okafor,,2026-12-01 09:00
+CA-2646,CA,FINTRAC,Suspicious Transaction Report (STR),2026-09-24,2026-09-25,,Filed on time,2026-09-24,,M. Chen,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+CA-2649,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-09-18,2026-09-25,,Filed on time,2026-09-19,,A. Okafor,,2026-12-01 09:00
+CA-2645,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-09-25,2026-10-02,,Filed on time,2026-09-28,,A. Okafor,,2026-12-01 09:00
+CA-2654,CA,FINTRAC,Suspicious Transaction Report (STR),2026-10-01,2026-10-02,,Filed on time,2026-10-02,,M. Chen,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+US-2634,US,FinCEN,Currency Transaction Report (CTR),2026-09-17,2026-10-02,,Filed on time,2026-09-29,,A. Okafor,,2026-12-01 09:00
+CA-2633,CA,FINTRAC,Suspicious Transaction Report (STR),2026-10-05,2026-10-06,,Filed after internal target (1 day),2026-10-07,,M. Chen,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+CA-2639,CA,FINTRAC,Large Cash Transaction Report (LCTR),2026-09-22,2026-10-07,,Filed late (3 days),2026-10-10,,S. Patel,,2026-12-01 09:00
+AU-2616,AU,AUSTRAC,Threshold Transaction Report (TTR),2026-09-24,2026-10-08,,Filed on time,2026-10-08,,L. Nguyen,,2026-12-01 09:00
+US-2647,US,FinCEN,Currency Transaction Report (CTR),2026-09-23,2026-10-08,,Filed on time,2026-09-25,,J. Rivera,,2026-12-01 09:00
+AU-2606,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-10-08,2026-10-13,,Filed on time,2026-10-13,,J. Rivera,,2026-12-01 09:00
+AU-2631,AU,AUSTRAC,Threshold Transaction Report (TTR),2026-10-04,2026-10-16,,Filed on time,2026-10-16,,J. Rivera,,2026-12-01 09:00
+CA-2617,CA,FINTRAC,Suspicious Transaction Report (STR),2026-10-16,2026-10-19,,Filed on time,2026-10-16,,M. Chen,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+US-2620,US,FinCEN,Suspicious Activity Report (SAR),2026-09-20,2026-10-20,,Filed on time,2026-09-27,,J. Rivera,,2026-12-01 09:00
+AU-2614,AU,AUSTRAC,International Funds Transfer Instruction (IFTI) report,2026-10-07,2026-10-21,,Filed on time,2026-10-17,,J. Rivera,,2026-12-01 09:00
+AU-2636,AU,AUSTRAC,International Funds Transfer Instruction (IFTI) report,2026-10-08,2026-10-22,,Filed on time,2026-10-21,,M. Chen,,2026-12-01 09:00
+CA-2622,CA,FINTRAC,Large Cash Transaction Report (LCTR),2026-10-08,2026-10-23,,Filed on time,2026-10-19,,A. Okafor,,2026-12-01 09:00
+CA-2656,CA,FINTRAC,Large Cash Transaction Report (LCTR),2026-10-10,2026-10-25,,Filed on time,2026-10-13,,A. Okafor,,2026-12-01 09:00
+US-2640,US,FinCEN,Suspicious Activity Report (SAR),2026-09-25,2026-10-25,,Filed on time,2026-10-23,2027-02-20,S. Patel,,2026-12-01 09:00
+US-2644,US,FinCEN,Currency Transaction Report (CTR),2026-10-12,2026-10-27,,Filed late (2 days),2026-10-29,,S. Patel,,2026-12-01 09:00
+AU-2607,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-10-24,2026-10-28,,Filed on time,2026-10-26,,L. Nguyen,,2026-12-01 09:00
+US-2652,US,FinCEN,Suspicious Activity Report (SAR),2026-10-03,2026-11-02,,Filed on time,2026-10-16,,J. Rivera,,2026-12-01 09:00
+US-2613,US,FinCEN,Suspicious Activity Report (SAR),2026-10-04,2026-11-03,,Filed on time,2026-10-12,,S. Patel,,2026-12-01 09:00
+AU-2641,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-01,2026-11-04,,Filed on time,2026-11-01,,J. Rivera,,2026-12-01 09:00
+US-2618,US,FinCEN,Suspicious Activity Report (SAR),2026-10-05,2026-11-04,,Filed on time,2026-10-14,2027-02-11,L. Nguyen,,2026-12-01 09:00
+US-2623,US,FinCEN,Suspicious Activity Report (SAR),2026-10-06,2026-11-05,,Filed on time,2026-10-27,,J. Rivera,,2026-12-01 09:00
+AU-2621,AU,AUSTRAC,Threshold Transaction Report (TTR),2026-10-25,2026-11-06,,Filed on time,2026-10-26,,A. Okafor,,2026-12-01 09:00
+CA-2629,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-11-02,2026-11-09,22 days overdue,Overdue,,,J. Rivera,,2026-12-01 09:00
+AU-2605,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-06,2026-11-11,,Filed on time,2026-11-09,,S. Patel,,2026-12-01 09:00
+AU-2655,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-06,2026-11-11,,Filed late (1 day),2026-11-12,,A. Okafor,,2026-12-01 09:00
+AU-2604,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-09,2026-11-12,,Filed on time,2026-11-09,,J. Rivera,,2026-12-01 09:00
+CA-2608,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-11-07,2026-11-13,,Filed on time,2026-11-08,,M. Chen,,2026-12-01 09:00
+US-2626,US,FinCEN,Currency Transaction Report (CTR),2026-10-30,2026-11-14,,Filed on time,2026-11-12,,M. Chen,,2026-12-01 09:00
+US-2625,US,FinCEN,Suspicious Activity Report (SAR),2026-10-16,2026-11-15,,Filed on time,2026-10-21,,L. Nguyen,,2026-12-01 09:00
+AU-2610,AU,AUSTRAC,International Funds Transfer Instruction (IFTI) report,2026-11-07,2026-11-20,,Filed on time,2026-11-20,,J. Rivera,,2026-12-01 09:00
+AU-2611,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-17,2026-11-20,,Filed late (2 days),2026-11-22,,J. Rivera,,2026-12-01 09:00
+US-2648,US,FinCEN,Suspicious Activity Report (SAR),2026-10-22,2026-11-21,,Filed on time,2026-10-27,,L. Nguyen,,2026-12-01 09:00
+CA-2603,CA,FINTRAC,Suspicious Transaction Report (STR),2026-11-21,2026-11-23,,Filed on time,2026-11-22,,A. Okafor,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+AU-2601,AU,AUSTRAC,Suspicious Matter Report (SMR),2026-11-20,2026-11-25,,Filed late (2 days),2026-11-27,,M. Chen,,2026-12-01 09:00
+CA-2642,CA,FINTRAC,Large Virtual Currency Transaction Report (LVCTR),2026-11-19,2026-11-26,,Filed late (3 days),2026-11-29,,J. Rivera,,2026-12-01 09:00
+AU-2635,AU,AUSTRAC,Threshold Transaction Report (TTR),2026-11-15,2026-11-27,,Filed late (1 day),2026-11-28,,M. Chen,,2026-12-01 09:00
+US-2643,US,FinCEN,Currency Transaction Report (CTR),2026-11-12,2026-11-27,,Filed on time,2026-11-13,,J. Rivera,,2026-12-01 09:00
+CA-2637,CA,FINTRAC,Suspicious Transaction Report (STR),2026-11-28,2026-11-30,,Filed on time,2026-11-28,,M. Chen,No fixed deadline; internal target of 1 working day(s),2026-12-01 09:00
+US-2627,US,FinCEN,Suspicious Activity Report (SAR),2026-10-31,2026-11-30,,Filed on time,2026-11-23,2027-03-23,A. Okafor,,2026-12-01 09:00
+AU-2602,AU,AUSTRAC,SMR related to terrorism financing,2026-11-30T16:45,2026-12-01 16:45,8 hours,Due today,,,S. Patel,,2026-12-01 09:00
+US-2653,US,FinCEN,Suspicious Activity Report (SAR),2026-11-07,2026-12-07,,Filed on time,2026-11-30,,J. Rivera,,2026-12-01 09:00
+US-2615,US,FinCEN,SAR on continuing activity,2026-08-10,2026-12-08,7 days,Open,,,L. Nguyen,,2026-12-01 09:00
+US-2630,US,FinCEN,Currency Transaction Report (CTR),2026-11-25,2026-12-10,,Filed on time,2026-11-27,,A. Okafor,,2026-12-01 09:00
+US-2638,US,FinCEN,Currency Transaction Report (CTR),2026-11-27,2026-12-12,11 days,Open,,,J. Rivera,,2026-12-01 09:00
+US-2624,US,FinCEN,Currency Transaction Report (CTR),2026-11-28,2026-12-13,,Filed on time,2026-11-29,,A. Okafor,,2026-12-01 09:00
+US-2609,US,FinCEN,Suspicious Activity Report (SAR),2026-11-16,2026-12-16,,Filed on time,2026-11-21,2027-03-21,M. Chen,,2026-12-01 09:00
+US-2632,US,FinCEN,Suspicious Activity Report (SAR),2026-11-18,2026-12-18,17 days,Open,,,J. Rivera,,2026-12-01 09:00
+US-2619,US,FinCEN,Suspicious Activity Report (SAR),2026-10-20,2026-12-19,18 days,Open,,,M. Chen,No suspect identified: bank may take up to 60 days,2026-12-01 09:00
+US-2650,US,FinCEN,Suspicious Activity Report (SAR),2026-11-24,2026-12-24,23 days,Open,,,A. Okafor,,2026-12-01 09:00
+US-2651,US,FinCEN,Suspicious Activity Report (SAR),2026-11-25,2026-12-25,24 days,Open,,,J. Rivera,,2026-12-01 09:00
