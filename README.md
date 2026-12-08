@@ -61,12 +61,27 @@ The summary also lists every late filing with how late it was, the other open ca
 
 Statuses: **Filed on time**, **Filed late**, **Overdue**, **Due today**, **Due soon** (within 3 days by default), **Open**, plus **Filed after internal target** and **Past internal target** for FINTRAC STRs.
 
+## Deadlines on your calendar
+
+A tracker only helps if someone opens it. Every run also writes calendar files to [`output/calendar/`](output/calendar/) that you can import into Google Calendar, Outlook, or Apple Calendar. No account access or sign-in needed.
+
+- **`all_open_deadlines.ics`** has every open deadline, for a manager or a shared team calendar.
+- **One file per analyst** (like `M_Chen.ics`) has only that analyst's cases.
+
+Each event is titled **"Case US-2615 - Due"** and that's it. No subject names, no report type, no amounts. A calendar invite shouldn't reveal that a SAR exists, and calendars get shared, synced to phones, and seen over shoulders. Anyone working the case knows what "due" means. The details stay in the tracker.
+
+Reminders go off 3 days before and on the day, at 9:00 a.m. (change both in `config.json`). Terrorism-financing SMRs get a timed event at the exact deadline, with reminders a day and an hour ahead. When a continuing activity SAR is scheduled, its next due date goes on the calendar too.
+
+A couple of things to know:
+- Outlook and Apple Calendar keep the reminders in the file. Google Calendar uses your default notification settings for imported events instead.
+- Re-importing the same file updates events rather than duplicating them in Outlook and Apple Calendar.
+
 ## Run it yourself
 
 ```bash
 pip install -r requirements.txt                     # the holidays library
 python -m deadlines.generate                        # writes data/cases.csv
-python -m deadlines.tracker                         # as of right now
+python -m deadlines.tracker                         # as of right now (also writes the calendar files)
 python -m deadlines.tracker --as-of 2026-12-01T09:00
 python -m unittest discover -s tests
 ```
@@ -82,6 +97,7 @@ The tests check the rules against dates worked out by hand, including:
 - an SMR formed the Wednesday before Easter
 - an SMR over Christmas, with and without New South Wales holidays
 - a terrorism-financing SMR filed one minute early and three hours late
+- calendar events that show only the case ID and "Due," with reminders 3 days out and on the day
 
 ## Notes
 

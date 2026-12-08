@@ -4,6 +4,7 @@ import unittest
 from datetime import date, datetime
 from pathlib import Path
 
+from deadlines.calendar import deadline_events, to_ics
 from deadlines.rules import add_business_days, business_days_between, due
 from deadlines.tracker import run, status_for, track
 
@@ -127,6 +128,59 @@ class StatusTests(unittest.TestCase):
             text = (tmp / "out" / "summary.md").read_text()
             self.assertIn("Needs attention", text)
             self.assertIn("Overdue", text)
+
+
+class CalendarTests(unittest.TestCase):
+    AS_OF = datetime(2026, 12, 1, 9, 0)
+
+    def ics(self, cases, cfg=CFG):
+        rows = track(cases, self.AS_OF, cfg)
+        return to_ics(deadline_events(rows), self.AS_OF)
+
+    def test_title_is_case_id_and_due_only(self):
+        text = self.ics([case("US_SAR", "2026-11-20", case_id="US-2701", institution_type="msb",
+                              suspect_identified="yes", analyst="J. Rivera")])
+        self.assertIn("SUMMARY:Case US-2701 - Due", text)
+        # nothing that hints at the report type or who's on the case
+        for word in ["SAR", "Suspicious", "FinCEN", "Rivera"]:
+            self.assertNotIn(word, text.replace("SAR STR SMR Deadline Tracker", ""))
+
+    def test_all_day_event_on_due_date_with_two_reminders(self):
+        text = self.ics([case("US_CTR", "2026-11-30")])           # due Dec 15
+        self.assertIn("DTSTART;VALUE=DATE:20261215", text)
+        self.assertIn("TRIGGER:-P2DT15H", text)                    # 9:00 a.m., 3 days before
+        self.assertIn("TRIGGER:PT9H", text)                        # 9:00 a.m. on the day
+
+    def test_hourly_deadline_is_a_timed_event(self):
+        text = self.ics([case("AU_SMR_TF", "2026-12-01T16:45")])
+        self.assertIn("DTSTART:20261202T164500", text)
+        self.assertIn("TRIGGER:-PT1H", text)
+
+    def test_filed_cases_are_left_off_but_next_continuing_sar_is_added(self):
+        events = deadline_events(track([
+            case("US_CTR", "2026-11-10", filed_on="2026-11-20"),
+            case("US_SAR", "2026-09-01", case_id="US-2702", institution_type="msb",
+                 suspect_identified="yes", filed_on="2026-09-20", continuing_activity="yes"),
+        ], self.AS_OF, CFG))
+        self.assertEqual([(e["case_id"], str(e["when"])) for e in events], [("US-2702", "2027-01-18")])
+
+    def test_one_file_per_analyst(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / "data").mkdir()
+            cases = [case("US_CTR", "2026-11-30", case_id="A-1", analyst="M. Chen"),
+                     case("US_CTR", "2026-11-30", case_id="A-2", analyst="S. Patel")]
+            with open(tmp / "data" / "cases.csv", "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(cases[0]))
+                w.writeheader()
+                w.writerows(cases)
+            run(self.AS_OF, tmp / "data", tmp / "out", CFG)
+            folder = tmp / "out" / "calendar"
+            self.assertEqual(sorted(p.name for p in folder.glob("*.ics")),
+                             ["M_Chen.ics", "S_Patel.ics", "all_open_deadlines.ics"])
+            chen = (folder / "M_Chen.ics").read_text()
+            self.assertIn("Case A-1", chen)
+            self.assertNotIn("Case A-2", chen)
 
 
 if __name__ == "__main__":

@@ -5,5 +5,10 @@
     "_note": "Business days skip weekends and national public holidays. Set a state or province (for example \"NSW\" or \"ON\") to also skip its local holidays.",
     "AU": null,
     "CA": null
+  },
+  "calendar": {
+    "_note": "Calendar files: a reminder this many days before each deadline, and another on the day, at this time.",
+    "remind_days_before": 3,
+    "remind_time": "09:00"
   }
 }

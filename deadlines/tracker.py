@@ -17,6 +17,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+from .calendar import write_calendars
 from .rules import RULES, due
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -170,6 +171,7 @@ def run(as_of: datetime, data_dir: Path = DATA, out_dir: Path = OUTPUT, cfg: dic
         w.writeheader()
         w.writerows(sorted(rows, key=lambda r: r["_sort"]))
     (out_dir / "summary.md").write_text(summary(rows, as_of), encoding="utf-8")
+    write_calendars(rows, as_of, out_dir, cfg)
     return rows
 
 
@@ -180,7 +182,7 @@ def main():
     rows = run(datetime.fromisoformat(args.as_of))
     counts = Counter(r["status"].split(" (")[0] for r in rows)
     print(", ".join(f"{n} {s.lower()}" for s, n in counts.most_common()))
-    print("Wrote output/deadline_report.csv and output/summary.md")
+    print("Wrote output/deadline_report.csv, output/summary.md and calendar files in output/calendar/")
 
 
 if __name__ == "__main__":
